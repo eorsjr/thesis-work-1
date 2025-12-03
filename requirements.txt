@@ -1,0 +1,6 @@
+datasets
+python-dotenv
+openai
+transformers
+torch
+accelerate
