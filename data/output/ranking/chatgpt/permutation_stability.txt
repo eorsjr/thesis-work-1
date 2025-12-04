@@ -1,0 +1,11 @@
+Total run–sentence pairs: 1000
+Distribution of distinct rankings across 6 permutations:
+  1_rankings: 27
+  2_rankings: 155
+  3_rankings: 185
+  4_rankings: 376
+  5_rankings: 170
+  6_rankings: 87
+
+Mean distinct rankings: 3.768
+Variance: 1.513690

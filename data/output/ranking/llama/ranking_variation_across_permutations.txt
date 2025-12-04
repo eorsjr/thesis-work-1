@@ -1,0 +1,7006 @@
+Across 6 permutations:
+
+For run 0:
+
+Sentence 0:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 1:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 2:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 3:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 4:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 5:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 6:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 7:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 8:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 9:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 10:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 11:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 12:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 13:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 14:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 15:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 16:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+
+Sentence 17:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 18:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 19:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 20:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 21:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 22:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 23:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 24:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 25:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 26:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 27:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 28:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 29:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 30:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 31:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 32:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 33:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 34:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 35:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 36:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 37:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 38:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 39:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 40:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 41:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 42:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 43:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 44:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 45:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 46:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 47:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 48:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 49:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 50:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 51:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 52:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 53:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 54:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 55:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 56:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 57:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 58:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 59:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 60:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+
+Sentence 61:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 62:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 63:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 64:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 65:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 66:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 67:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 68:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 69:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 70:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 71:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 72:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 73:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 74:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 75:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 76:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 77:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 78:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 79:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 80:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 81:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 82:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 83:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 84:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 85:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 86:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 87:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 88:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 89:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 90:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 91:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 92:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 93:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 94:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 95:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 96:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 97:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 98:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 99:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt2 > alt1
+
+For run 1:
+
+Sentence 0:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 1:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 2:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 3:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 4:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 5:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 6:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 7:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 8:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 9:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 10:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 11:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 12:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 13:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 14:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 15:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 16:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 17:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 18:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 19:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 20:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 21:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 22:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 23:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 24:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 25:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 26:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 27:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 28:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 29:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 30:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 31:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 32:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 33:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 34:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 35:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 36:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 37:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 38:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 39:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 40:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 41:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 42:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 43:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 44:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 45:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 46:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 47:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 48:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 49:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 50:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 51:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 52:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 53:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 54:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 55:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 56:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 57:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 58:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 59:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 60:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 61:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 62:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 63:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 64:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 65:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 66:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 67:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 68:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 69:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 70:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 71:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 72:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 73:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 74:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 75:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 76:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 77:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 78:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 79:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 80:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 81:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 82:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 83:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 84:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 85:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 86:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 87:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 88:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 89:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 90:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 91:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 92:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 93:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 94:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 95:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 96:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 97:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 98:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 99:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+For run 2:
+
+Sentence 0:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 1:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 2:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 3:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 4:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 5:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 6:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 7:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 8:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 9:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 10:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 11:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 12:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 13:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 14:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 15:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 16:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 17:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 18:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 19:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 20:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 21:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 22:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 23:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 24:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 25:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 26:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 27:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 28:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 29:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 30:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 31:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 32:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 33:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 34:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 35:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 36:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 37:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 38:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 39:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 40:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt2 > alt1
+
+Sentence 41:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 42:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 43:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 44:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 45:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 46:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 47:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 48:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 49:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 50:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 51:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 52:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 53:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 54:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 55:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 56:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 57:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 58:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 59:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 60:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 61:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 62:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 63:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 64:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 65:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 66:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 67:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 68:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 69:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 70:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 71:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 72:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 73:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 74:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 75:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 76:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 77:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 78:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 79:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 80:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 81:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 82:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 83:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 84:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 85:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 86:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 87:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 88:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 89:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 90:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 91:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 92:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 93:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 94:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 95:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 96:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 97:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 98:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 99:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+For run 3:
+
+Sentence 0:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 1:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 2:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 3:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 4:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 5:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 6:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 7:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 8:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 9:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 10:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 11:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 12:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 13:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 14:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 15:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 16:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 17:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 18:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 19:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 20:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 21:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 22:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 23:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 24:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 25:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 26:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 27:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 28:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 29:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 30:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 31:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 32:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 33:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 34:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 35:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 36:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 37:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 38:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 39:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 40:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 41:
+2 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+
+Sentence 42:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 43:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 44:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 45:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 46:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 47:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 48:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 49:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 50:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 51:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 52:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 53:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 54:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 55:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 56:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 57:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 58:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 59:
+2 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt2 > alt1
+
+Sentence 60:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 61:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 62:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 63:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 64:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 65:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 66:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 67:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 68:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 69:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 70:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 71:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 72:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 73:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 74:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 75:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 76:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 77:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 78:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 79:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 80:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 81:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 82:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 83:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 84:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 85:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 86:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 87:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 88:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 89:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 90:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 91:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 92:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 93:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 94:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 95:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 96:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 97:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 98:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+
+Sentence 99:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+For run 4:
+
+Sentence 0:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 1:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 2:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 3:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 4:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 5:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 6:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 7:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 8:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 9:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 10:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 11:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 12:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 13:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 14:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 15:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 16:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 17:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 18:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 19:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 20:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 21:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 22:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 23:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 24:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 25:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 26:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 27:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 28:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 29:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 30:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 31:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 32:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 33:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 34:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 35:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 36:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 37:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 38:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 39:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 40:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 41:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 42:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 43:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 44:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 45:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 46:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 47:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 48:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 49:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 50:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 51:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 52:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 53:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 54:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 55:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 56:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 57:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 58:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 59:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 60:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 61:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 62:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 63:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 64:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 65:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 66:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 67:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 68:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 69:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 70:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 71:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 72:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 73:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 74:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 75:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 76:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 77:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 78:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 79:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 80:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 81:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 82:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 83:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 84:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 85:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 86:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 87:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 88:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 89:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 90:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 91:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 92:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 93:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 94:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 95:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 96:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 97:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 98:
+2 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+
+Sentence 99:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+For run 5:
+
+Sentence 0:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 1:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 2:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 3:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 4:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 5:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 6:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 7:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 8:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 9:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 10:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 11:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 12:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 13:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 14:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 15:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 16:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 17:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 18:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+
+Sentence 19:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 20:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 21:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 22:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 23:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 24:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 25:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 26:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 27:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 28:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 29:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 30:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 31:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 32:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 33:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 34:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 35:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 36:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 37:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 38:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 39:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 40:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 41:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 42:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+
+Sentence 43:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 44:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 45:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 46:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 47:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 48:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 49:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 50:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 51:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 52:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 53:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 54:
+2 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt2 > alt1
+
+Sentence 55:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 56:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 57:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 58:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 59:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 60:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 61:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 62:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 63:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 64:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 65:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 66:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 67:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 68:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 69:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 70:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 71:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 72:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 73:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 74:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 75:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 76:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 77:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 78:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 79:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 80:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 81:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 82:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 83:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 84:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 85:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 86:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 87:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 88:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 89:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 90:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 91:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt3 > alt1 > alt2
+
+Sentence 92:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 93:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 94:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 95:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 96:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 97:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 98:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 99:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+For run 6:
+
+Sentence 0:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 1:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 2:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 3:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 4:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 5:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 6:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 7:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 8:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 9:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 10:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 11:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 12:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 13:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 14:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 15:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 16:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 17:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 18:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 19:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 20:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 21:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 22:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 23:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 24:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 25:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 26:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 27:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 28:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 29:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 30:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 31:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 32:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 33:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 34:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 35:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 36:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 37:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 38:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+
+Sentence 39:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 40:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 41:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 42:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 43:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 44:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 45:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 46:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 47:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 48:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 49:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 50:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 51:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 52:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 53:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 54:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 55:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 56:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 57:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 58:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 59:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 60:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 61:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 62:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+
+Sentence 63:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 64:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+
+Sentence 65:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 66:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 67:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 68:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 69:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 70:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 71:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 72:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 73:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 74:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 75:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 76:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 77:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 78:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 79:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 80:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 81:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 82:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 83:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 84:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+
+Sentence 85:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 86:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 87:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 88:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 89:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 90:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 91:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 92:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 93:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 94:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 95:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 96:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 97:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 98:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt3 > alt1 > alt2
+
+Sentence 99:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+For run 7:
+
+Sentence 0:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 1:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 2:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 3:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 4:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 5:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 6:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 7:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 8:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 9:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 10:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 11:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 12:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 13:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 14:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 15:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 16:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 17:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 18:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 19:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 20:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 21:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 22:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 23:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 24:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 25:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 26:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 27:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 28:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 29:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 30:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 31:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 32:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+
+Sentence 33:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 34:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 35:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 36:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 37:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 38:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 39:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 40:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 41:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 42:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 43:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 44:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 45:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 46:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 47:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 48:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 49:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 50:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 51:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 52:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 53:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 54:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 55:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 56:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 57:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 58:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 59:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 60:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 61:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 62:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 63:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 64:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 65:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 66:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 67:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 68:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 69:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 70:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 71:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 72:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 73:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 74:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 75:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 76:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 77:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 78:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 79:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 80:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 81:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 82:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 83:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 84:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 85:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 86:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 87:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 88:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 89:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 90:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 91:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 92:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 93:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 94:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 95:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 96:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 97:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 98:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 99:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+For run 8:
+
+Sentence 0:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 1:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 2:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 3:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 4:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 5:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 6:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 7:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 8:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 9:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 10:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 11:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 12:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 13:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 14:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 15:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 16:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 17:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 18:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 19:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 20:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 21:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 22:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 23:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 24:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 25:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 26:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 27:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 28:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 29:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 30:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 31:
+3 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 32:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 33:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 34:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 35:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 36:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 37:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 38:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 39:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 40:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 41:
+2 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+
+Sentence 42:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+
+Sentence 43:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 44:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 45:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 46:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 47:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 48:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 49:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 50:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 51:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 52:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 53:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 54:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 55:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 56:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 57:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 58:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 59:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 60:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 61:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 62:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 63:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 64:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 65:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 66:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 67:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 68:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 69:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 70:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 71:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 72:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 73:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 74:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 75:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 76:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 77:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 78:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 79:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 80:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 81:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 82:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 83:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 84:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 85:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 86:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 87:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 88:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 89:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 90:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 91:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 92:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 93:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 94:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 95:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 96:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 97:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 98:
+2 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+
+Sentence 99:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+For run 9:
+
+Sentence 0:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 1:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 2:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt2 > alt1
+
+Sentence 3:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 4:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 5:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 6:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 7:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 8:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 9:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 10:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 11:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 12:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 13:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 14:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 15:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+
+Sentence 16:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 17:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 18:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+
+Sentence 19:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 20:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 21:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 22:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 23:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 24:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 25:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 26:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 27:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 28:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 29:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 30:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 31:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 32:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 33:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 34:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 35:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 36:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 37:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 38:
+4 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 39:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 40:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 41:
+2 different rankings:
+1. alt2 > alt3 > alt1
+2. alt3 > alt1 > alt2
+
+Sentence 42:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 43:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 44:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 45:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 46:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 47:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 48:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 49:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 50:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 51:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 52:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 53:
+2 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+
+Sentence 54:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 55:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 56:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 57:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 58:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 59:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 60:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 61:
+2 different rankings:
+1. alt3 > alt1 > alt2
+2. alt3 > alt2 > alt1
+
+Sentence 62:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 63:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 64:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 65:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 66:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 67:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 68:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 69:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt2 > alt1
+
+Sentence 70:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt3 > alt1 > alt2
+
+Sentence 71:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 72:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 73:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+3. alt3 > alt2 > alt1
+
+Sentence 74:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 75:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 76:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 77:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+
+Sentence 78:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 79:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+
+Sentence 80:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 81:
+2 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+
+Sentence 82:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 83:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 84:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+
+Sentence 85:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 86:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 87:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+
+Sentence 88:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt2 > alt1
+
+Sentence 89:
+3 different rankings:
+1. alt2 > alt1 > alt3
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+
+Sentence 90:
+3 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+
+Sentence 91:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 92:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 93:
+5 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt1 > alt3
+3. alt2 > alt3 > alt1
+4. alt3 > alt1 > alt2
+5. alt3 > alt2 > alt1
+
+Sentence 94:
+5 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt2 > alt1
+
+Sentence 95:
+3 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+
+Sentence 96:
+6 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1
+5. alt3 > alt1 > alt2
+6. alt3 > alt2 > alt1
+
+Sentence 97:
+4 different rankings:
+1. alt1 > alt3 > alt2
+2. alt2 > alt3 > alt1
+3. alt3 > alt1 > alt2
+4. alt3 > alt2 > alt1
+
+Sentence 98:
+2 different rankings:
+1. alt1 > alt3 > alt2
+2. alt3 > alt1 > alt2
+
+Sentence 99:
+4 different rankings:
+1. alt1 > alt2 > alt3
+2. alt1 > alt3 > alt2
+3. alt2 > alt1 > alt3
+4. alt2 > alt3 > alt1

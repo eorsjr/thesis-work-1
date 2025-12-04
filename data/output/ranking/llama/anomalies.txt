@@ -1,0 +1,56 @@
+--- triplet_ranking_results_1.csv ---
+
+Number of invalid rows: 14 
+
+      run_id  row_index  perm_id                 alt_order                                           response
+570        0         95        0  ['alt1', 'alt2', 'alt3']  A > B > A is incorrect because B is a differen...
+592        0         98        4  ['alt3', 'alt1', 'alt2']                                              A > B
+1170       1         95        0  ['alt1', 'alt2', 'alt3']                                          A > B > A
+1616       2         69        2  ['alt2', 'alt1', 'alt3']            A > B > "speech disorders by teachers."
+1770       2         95        0  ['alt1', 'alt2', 'alt3']                                          A > B > A
+2370       3         95        0  ['alt1', 'alt2', 'alt3']                                          A > B > A
+2392       3         98        4  ['alt3', 'alt1', 'alt2']                                              A > B
+2970       4         95        0  ['alt1', 'alt2', 'alt3']                                          A > B > A
+2989       4         98        1  ['alt1', 'alt3', 'alt2']                                              A > B
+3570       5         95        0  ['alt1', 'alt2', 'alt3']                                          A > B > A
+4170       6         95        0  ['alt1', 'alt2', 'alt3']                                          A > B > A
+4770       7         95        0  ['alt1', 'alt2', 'alt3']                                          A > B > A
+5816       9         69        2  ['alt2', 'alt1', 'alt3']            A > B > "speech disorders by teachers."
+5970       9         95        0  ['alt1', 'alt2', 'alt3']                                          A > B > A
+
+--- triplet_ranking_results_2.csv ---
+
+Number of invalid rows: 10 
+
+      run_id  row_index  perm_id                 alt_order response
+573        0         95        3  ['alt2', 'alt3', 'alt1']    A > C
+592        0         98        4  ['alt3', 'alt1', 'alt2']    A > B
+1192       1         98        4  ['alt3', 'alt1', 'alt2']    A > B
+2373       3         95        3  ['alt2', 'alt3', 'alt1']    A > C
+2973       4         95        3  ['alt2', 'alt3', 'alt1']    A > C
+2992       4         98        4  ['alt3', 'alt1', 'alt2']    A > B
+3592       5         98        4  ['alt3', 'alt1', 'alt2']    A > B
+4773       7         95        3  ['alt2', 'alt3', 'alt1']    A > C
+4792       7         98        4  ['alt3', 'alt1', 'alt2']    A > B
+5392       8         98        4  ['alt3', 'alt1', 'alt2']    A > B
+
+--- triplet_ranking_results_3.csv ---
+
+Number of invalid rows: 15 
+
+      run_id  row_index  perm_id                 alt_order   response
+573        0         95        3  ['alt2', 'alt3', 'alt1']      A > C
+592        0         98        4  ['alt3', 'alt1', 'alt2']      A > B
+2370       3         95        0  ['alt1', 'alt2', 'alt3']  A > B > A
+2373       3         95        3  ['alt2', 'alt3', 'alt1']      A > C
+2390       3         98        2  ['alt2', 'alt1', 'alt3']      C > A
+2973       4         95        3  ['alt2', 'alt3', 'alt1']      A > C
+2992       4         98        4  ['alt3', 'alt1', 'alt2']      A > B
+4192       6         98        4  ['alt3', 'alt1', 'alt2']      A > B
+4773       7         95        3  ['alt2', 'alt3', 'alt1']      A > C
+4792       7         98        4  ['alt3', 'alt1', 'alt2']      A > B
+5373       8         95        3  ['alt2', 'alt3', 'alt1']      A > C
+5392       8         98        4  ['alt3', 'alt1', 'alt2']      A > B
+5973       9         95        3  ['alt2', 'alt3', 'alt1']      A > C
+5989       9         98        1  ['alt1', 'alt3', 'alt2']      A > B
+5992       9         98        4  ['alt3', 'alt1', 'alt2']      A > B
